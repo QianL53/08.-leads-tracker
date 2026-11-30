@@ -1,0 +1,54 @@
+body {
+   font-family: Arial, Helvetica, sans-serif; 
+   margin: 0;
+   padding: 24px;
+   min-width: 400px;
+}
+
+#input {
+    padding: 12px 12px;
+    line-height: 120%;
+    width: 360px;
+    border: 1px solid #D5D5F3;
+    border-radius: 2px;
+    margin-bottom: 16px;
+}
+
+button {
+    background: #5B31DA;
+    color: #ffffff;
+    border: 1px solid #5B31DA;
+    border-radius: 2px;
+    padding: 10px 16px;
+    margin-right: 4px;
+
+}
+
+#save-tab-btn {
+    /* background: #D5D5F3;
+    color: #5B31DA;
+    border: 1px solid #D5D5F3; */
+    background: #ffffff;
+    color: #5B31DA;
+}
+
+#delete-btn {
+    background: #ffffff;
+    color: #5B31DA;
+
+}
+
+ul {
+    padding: 0;
+    list-style-type: none;
+
+}
+
+li {
+    margin: 4px 0;
+
+}
+
+a {
+    color: #5B31DA;
+}
